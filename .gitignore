@@ -1,0 +1,49 @@
+# ===== Build artifacts =====
+Debug/
+Release/
+.build/
+build/
+cmake-build-*/
+
+# ===== Object / binary files =====
+*.o
+*.d
+*.elf
+*.bin
+*.hex
+*.map
+*.lst
+
+# ===== CubeIDE / Eclipse =====
+.settings/
+.project
+.cproject
+*.launch
+
+# ===== IDE temp files =====
+*.log
+*.tmp
+*.swp
+*.bak
+*.orig
+
+# ===== OS files =====
+.DS_Store
+Thumbs.db
+
+# ===== CMake =====
+CMakeFiles/
+cmake_install.cmake
+CMakeCache.txt
+
+# ===== VS Code =====
+.vscode/
+
+# ===== Python / scripts (אם יהיו) =====
+__pycache__/
+*.pyc
+
+# ===== IDE specific =====
+.idea/
+.mxproject
+*.ioc.bak
